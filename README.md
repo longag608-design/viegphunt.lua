@@ -38,3 +38,13 @@ This repository includes configuration for:
 ├── LICENSE             # License
 └── README.md           # This file
 ```
+## Installation
+
+Use this script to install Hyprland (Lua config for Hyprland 0.57+) on an Arch-based system:
+
+```bash
+git clone --depth=1 https://github.com/longag608-design/viegphunt.lua
+cd ~/viegphunt.lua
+chmod +x install.sh arch.sh
+./install.sh
+```
