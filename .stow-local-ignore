@@ -25,3 +25,4 @@ _darcs
 ^/LICENSE.*
 ^/COPYING
 ^arch\.sh$
+^install\.sh$
